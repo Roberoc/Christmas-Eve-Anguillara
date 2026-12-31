@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
 <title>Christmas Eve - Anguillara Sabazia</title>
 
 <style>
+
 * {
     box-sizing: border-box;
 }
@@ -53,19 +55,31 @@ h2 {
     margin: 0 0 26px;
 }
 
-.player {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16/9;
-    border-radius: 12px;
-    overflow: hidden;
-    background: #14241f;
+.video-section {
+    padding: 45px 10px;
 }
 
-.player iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
+.video-title {
+    font-size: 22px;
+    color: #2e5749;
+    margin-bottom: 30px;
+}
+
+.video-button {
+    display: inline-block;
+    background: #2e5749;
+    color: white;
+    padding: 20px 35px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px #0002;
+    transition: background 0.3s ease;
+}
+
+.video-button:hover {
+    background: #1e3b31;
 }
 
 p {
@@ -78,10 +92,6 @@ p {
     margin: 22px 0 8px;
 }
 
-a {
-    color: #8d2c3b;
-}
-
 footer {
     font-size: 12px;
     color: #7b7d74;
@@ -89,6 +99,7 @@ footer {
 }
 
 @media (max-width: 480px) {
+
     .wrap {
         padding: 12px;
         margin: 12px auto;
@@ -97,51 +108,62 @@ footer {
     .card {
         padding: 18px;
     }
+
+    .video-button {
+        font-size: 17px;
+        padding: 18px 22px;
+    }
 }
+
 </style>
 </head>
 
 <body>
 
 <main class="wrap">
+
 <section class="card">
 
-<div class="eyebrow">Un ricordo di famiglia</div>
+<div class="eyebrow">
+    Un ricordo di famiglia
+</div>
 
 <h1>Christmas Eve</h1>
 
 <h2>Anguillara Sabazia · 24 dicembre</h2>
 
-<div class="player">
-    <iframe
-        src="https://www.youtube-nocookie.com/embed/a8E4zBy0-U0"
-        title="Christmas Eve - Anguillara Sabazia"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen
-        loading="lazy">
-    </iframe>
+<div class="video-section">
+
+    <p class="video-title">
+        Il nostro Natale da ricordare
+    </p>
+
+    <a
+        class="video-button"
+        href="https://youtu.be/a8E4zBy0-U0?is=c8-lt61mdbqhom81"
+        target="_blank"
+        rel="noopener noreferrer">
+
+        ▶ GUARDA IL NOSTRO NATALE
+
+    </a>
+
 </div>
 
-<div class="ornament">✦ ❄ ✦</div>
+<div class="ornament">
+    ✦ ❄ ✦
+</div>
 
 <p>
-Una serata da ricordare, fatta di sorrisi,
-affetti e piccoli momenti speciali.
-</p>
-
-<p>
-Se il lettore non parte,
-<a href="https://youtu.be/a8E4zBy0-U0?is=c8-lt61mdbqhom81"
-   target="_blank"
-   rel="noopener noreferrer">
-guarda il filmato su YouTube
-</a>.
+    Una serata da ricordare, fatta di sorrisi,
+    affetti e piccoli momenti speciali.
 </p>
 
 </section>
 
-<footer>Un Natale da conservare nel cuore.</footer>
+<footer>
+    Un Natale da conservare nel cuore.
+</footer>
 
 </main>
 
